@@ -2,7 +2,7 @@
 All of these examples were extracted from the images they are displayed with.  
 Neofetch was used as a way to showcase the different colors that were extracted.
 #### NOTE
-Please disregard the shell prompt seen in the examples!! It was set to complement a very specific color scheme and was not equipped to properly display with some of the palettes that were extracted.
+Please disregard the shell prompt seen in the examples!! It was set to complement a very specific color scheme and was not equipped to properly display with some of the palettes that were showcased.
 #
 <br>
 <br>
