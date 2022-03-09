@@ -1,4 +1,4 @@
-# Archive of Palette Examples
+# Description
 All of these examples were extracted from the images they are displayed with.  
 Neofetch was used as a way to showcase the different colors that were extracted.
 #### NOTE
