@@ -9,6 +9,7 @@ Please disregard the shell prompt seen in the examples!! It was set to complemen
 
 <img src = "https://github.com/AlTimofeyev/pypalex/blob/main/Resources/AutumnTreeColors-Example.PNG">
 <img src = "https://github.com/AlTimofeyev/pypalex/blob/main/Resources/CharlVanRooy-WinterPark-Example.PNG">
+<img src = "https://github.com/AlTimofeyev/pypalex/blob/main/Resources/Gemi-TimeToDyeWithYou-Example.PNG">
 <img src = "https://github.com/AlTimofeyev/pypalex/blob/main/Resources/Cyberpunk-Example.PNG">
 <img src = "https://github.com/AlTimofeyev/pypalex/blob/main/Resources/DaoTrongLe-MinekoMemory-Example.PNG">
 <img src = "https://github.com/AlTimofeyev/pypalex/blob/main/Resources/DaoTrongLe-Reindeer-Example.PNG">
@@ -16,4 +17,4 @@ Please disregard the shell prompt seen in the examples!! It was set to complemen
 <img src = "https://github.com/AlTimofeyev/pypalex/blob/main/Resources/DaoTrongLe-TreeHouse-Example.PNG">
 <img src = "https://github.com/AlTimofeyev/pypalex/blob/main/Resources/FreeStyleYohan1754-HolidayGirl-Example.PNG">
 <img src = "https://github.com/AlTimofeyev/pypalex/blob/main/Resources/FreeStyleYohan1754-Witch-Example.PNG">
-<img src = "https://github.com/AlTimofeyev/pypalex/blob/main/Resources/Gemi-TimeToDyeWithYou-Example.PNG">
+
