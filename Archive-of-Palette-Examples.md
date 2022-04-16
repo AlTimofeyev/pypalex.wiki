@@ -12,6 +12,7 @@ Please disregard the shell prompt seen in the examples!! It was set to complemen
 <img src = "https://github.com/AlTimofeyev/pypalex/blob/main/Resources/DaoTrongLe-Reindeer-Example.PNG">
 <img src = "https://github.com/AlTimofeyev/pypalex/blob/main/Resources/AutumnTreeColors-Example.PNG">
 <img src = "https://github.com/AlTimofeyev/pypalex/blob/main/Resources/CharlVanRooy-WinterPark-Example.PNG">
+<img src = "https://github.com/AlTimofeyev/pypalex/blob/main/Resources/FirPinecones-Example.PNG">
 <img src = "https://github.com/AlTimofeyev/pypalex/blob/main/Resources/Cyberpunk-Example.PNG">
 <img src = "https://github.com/AlTimofeyev/pypalex/blob/main/Resources/DaoTrongLe-MinekoMemory-Example.PNG">
 <img src = "https://github.com/AlTimofeyev/pypalex/blob/main/Resources/DaoTrongLe-Snow-Example.PNG">
