@@ -23,10 +23,9 @@ This page is just going to explain how the palette extractor works.
        'Magenta': ([2D list of light magenta colors], [2D list of normal magenta colors], [2D list of dark magenta colors]) }
 4. Only **ONE** color, for each of the light/normal/dark palettes, is selected from each of the 6 base colors.
    - **_NOTE_**: There is a tiny bit of randomness in the selection process as well. Example: There are 1,000 light red colors in the image. 5 of those light red colors appear exactly 20 times each while the rest of the light red colors may appear less than 15 times each. If that is the case, then PyPalEx will randomly choose one of these 5 light red colors that appear the most and use that for the light red color.
-   - { 'Red': [light red, normal red, dark red], 'Yellow': [light yellow, normal yellow, dark yellow], 
-       'Green': [light green, normal green, dark green],  
-       'Cyan': [light cyan, normal cyan, dark cyan], 'Blue': [light blue, normal blue, dark blue], 
-       'Magenta': [light magenta, normal magenta, dark magenta] }
+   - { 'Red': [light red, normal red, dark red], 'Yellow': [light yellow, normal yellow, dark yellow],  
+       'Green': [light green, normal green, dark green], 'Cyan': [light cyan, normal cyan, dark cyan],  
+       'Blue': [light blue, normal blue, dark blue], 'Magenta': [light magenta, normal magenta, dark magenta] }
 5. The **MOST** dominant color in the image, that appears the most, is selected to be used as the black and white color.
 6. The **MOST** and **LEAST** dominant color in the image is selected to be the background and the foreground.
    - The background is always a shade of the most dominant color.
