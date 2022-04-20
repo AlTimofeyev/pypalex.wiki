@@ -31,3 +31,20 @@ This page is just going to explain how the palette extractor works.
    - The background is always a shade of the most dominant color.
    - The foreground is always a shade of the least dominant color.
 7. The background and foreground saturation and lightness values are hardcoded, to avoid clashing colors.
+
+## Organization of Color Palettes into Color-Scheme Resemblance
+1. **The Light color scheme:**
+   - foreground: "light foreground" (hardcoded to be dark)
+   - background: "light background" (hardcoded to be light)
+   - normal colors: "normal palette"
+   - bright colors: "dark palette"
+2. **The Normal color scheme:**
+   - foreground: "normal foreground" (hardcoded to be between light and dark, with some saturation)
+   - background: "normal background" (hardcoded to be between light and dark)
+   - normal colors: "dark palette"
+   - bright colors: "light palette"
+3. **The Dark color scheme:**
+   - foreground: "dark foreground" (hardcoded to be light)
+   - background: "dark foreground" (hardcoded to be dark)
+   - normal colors: "normal palette"
+   - bright colors: "light palette"
