@@ -45,6 +45,6 @@ This page is just going to explain how the palette extractor works.
    - bright colors: "light palette"
 3. **The Dark color scheme:**
    - foreground: "dark foreground" (hardcoded to be light)
-   - background: "dark foreground" (hardcoded to be dark)
+   - background: "dark background" (hardcoded to be dark)
    - normal colors: "normal palette"
    - bright colors: "light palette"
