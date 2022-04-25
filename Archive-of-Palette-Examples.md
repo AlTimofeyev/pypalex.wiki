@@ -28,3 +28,4 @@ Please disregard the shell prompt seen in the examples!! It was set to complemen
 <img src = "https://github.com/AlTimofeyev/pypalex/blob/main/Resources/WinterForest-Example.PNG">
 <img src = "https://github.com/AlTimofeyev/pypalex/blob/main/Resources/SylvainSarrailh-ForestOfLiars1-YellowRunes-Example.PNG">
 <img src = "https://github.com/AlTimofeyev/pypalex/blob/main/Resources/YurikaR-Arknights-Example.PNG">
+<img src = "https://github.com/AlTimofeyev/pypalex/blob/main/Resources/YurikaR-Arknights-Pastel_Example.PNG">
