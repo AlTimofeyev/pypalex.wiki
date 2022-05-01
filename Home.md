@@ -1,3 +1,4 @@
+# Welcome to the PyPalEx Wiki!
 # Purpose
 The purpose of PyPalEx is to be a bare-bones tool with the sole task of **ONLY** extracting colors from images. Nothing more. Nothing less.  
 The extracted color palettes are organized in a way that resembles a color-scheme in the json file, but this organization of extracted colors is only meant for the ease of use by artist and those in the tech community that decide to use this tool to make their own theme managers. It's up to the people that use this tool to decide how they want to use the data in the json file(s).
