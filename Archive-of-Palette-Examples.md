@@ -25,7 +25,10 @@ Please disregard the shell prompt seen in the examples!! It was set to complemen
 <img src = "https://github.com/AlTimofeyev/pypalex/blob/main/Resources/KiSei2-LastChristmas-Example.PNG">
 <img src = "https://github.com/AlTimofeyev/pypalex/blob/main/Resources/Manino-LeafFluffles-Example.PNG">
 <img src = "https://github.com/AlTimofeyev/pypalex/blob/main/Resources/SeoRang-AutumnLeaves-Example.PNG">
+<img src = "https://github.com/AlTimofeyev/pypalex/blob/main/Resources/SeoRang-AutumnLeaves-Pastel_Example.PNG">
 <img src = "https://github.com/AlTimofeyev/pypalex/blob/main/Resources/WinterForest-Example.PNG">
+<img src = "https://github.com/AlTimofeyev/pypalex/blob/main/Resources/WinterForest-Pastel_Example.PNG">
 <img src = "https://github.com/AlTimofeyev/pypalex/blob/main/Resources/SylvainSarrailh-ForestOfLiars1-YellowRunes-Example.PNG">
+<img src = "https://github.com/AlTimofeyev/pypalex/blob/main/Resources/SylvainSarrailh-ForestOfLiars1-YellowRunes-Pastel_Example.PNG">
 <img src = "https://github.com/AlTimofeyev/pypalex/blob/main/Resources/YurikaR-Arknights-Example.PNG">
 <img src = "https://github.com/AlTimofeyev/pypalex/blob/main/Resources/YurikaR-Arknights-Pastel_Example.PNG">
