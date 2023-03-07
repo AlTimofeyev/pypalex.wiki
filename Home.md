@@ -45,11 +45,13 @@ This section is just going to explain how the palette extractor works.
        'Blue': [light blue, normal blue, dark blue], 'Magenta': [light magenta, normal magenta, dark magenta] }
    - A variation of Euclidean Distance is used to select each of these colors.
    - There is a tiny bit of variation that was purposefully left in during this selection process, but the variation is so minor that it is barely noticeable and can be removed in the future if requested by the users.
-4. The hue of the **MOST** dominant color in the image, that appears the most, is selected to be used as the black and white color.
-5. The hue of the **MOST** dominant color in the image and it's complimentary hue is selected to be the background and the foreground.
+4. PyPalEx then checks for any missing colors and borrows them from one of the already-extracted colors.
+   - During this color borrowing process, the hue of the borrowed color is shifted slightly so that you don't have two of the same exact color.
+5. The hue of the **MOST** dominant color in the image, that appears the most, is selected to be used as the black and white color.
+6. The hue of the **MOST** dominant color in the image and it's complimentary hue is selected to be the background and the foreground.
    - The background is always a shade of the most dominant color.
    - The foreground is always a shade of the complementary color.
-6. The background and foreground saturation and lightness values are hardcoded, to avoid clashing colors and for better contrast.
+7. The background and foreground saturation and lightness values are hardcoded, to avoid clashing colors and for better contrast.
 
 ### Organization of Color Palettes into Color-Scheme Resemblance
 1. **The Light color scheme:**
