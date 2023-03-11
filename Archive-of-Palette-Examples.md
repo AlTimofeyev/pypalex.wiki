@@ -192,7 +192,7 @@ Below is the credits section to the artists and photographers of each example im
 - Sources
    - [Yellow Ruins](https://www.artstation.com/artwork/A9kWEV)
 
-### Tsujiko / つじこ / tsujin_bohboh)
+### Tsujiko / つじこ / tsujin_bohboh
 - Socials
    - [Twitter - @tsujin_bohboh](https://twitter.com/tsujin_bohboh)
    - [Instagram - @tsujin_bohboh](https://www.instagram.com/tsujin_bohboh/)
