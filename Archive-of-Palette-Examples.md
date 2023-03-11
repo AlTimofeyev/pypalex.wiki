@@ -8,6 +8,7 @@ Please disregard the shell prompt seen in the examples!! It was set to complemen
 <br>
 
 <img src = "https://github.com/AlTimofeyev/pypalex/blob/main/Assets/Palette_Examples/EXAMPLE-tsujin_bohboh-Holiday.PNG">
+----
 <img src = "https://github.com/AlTimofeyev/pypalex/blob/main/Assets/Palette_Examples/EXAMPLE-Craig_Adderley-LongPondAutumnRoad.PNG">
 <img src = "https://github.com/AlTimofeyev/pypalex/blob/main/Assets/Palette_Examples/EXAMPLE-Mumuxi-Ganyu_Genshin_Impact.PNG">
 <img src = "https://github.com/AlTimofeyev/pypalex/blob/main/Assets/Palette_Examples/EXAMPLE-Gemi-Time_To_Dye_With_You.PNG">
