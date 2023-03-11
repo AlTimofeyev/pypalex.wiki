@@ -143,7 +143,7 @@ Below is the credits section to the artists and photographers of each example im
    - [Pexels - @thatguycraig000](https://www.pexels.com/@thatguycraig000/)
    - [Instagram - @throughcoatedglass](https://www.instagram.com/throughcoatedglass/)
 - Sources
-   - [Concrete Road Between Trees](https://www.pexels.com/photo/concrete-road-between-trees-1563356/)\
+   - [Concrete Road Between Trees](https://www.pexels.com/photo/concrete-road-between-trees-1563356/)
 
 ### Dao Le Trong
 - Socials
