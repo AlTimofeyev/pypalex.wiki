@@ -23,10 +23,15 @@ This section is just going to explain how the palette extractor works.
 ### Definitions
 - Base Colors: There are 6 base colors that are extracted from every image.
   - *[red, yellow, green, cyan, blue, magenta]*  
-- Color Types: There are 3 color types that are derived from the base colors.
+- Color Types: Each base color has 3 color types.
   - *[light, normal, dark]*
-- Palette Themes: There are two color-schemes that are organized using the extracted colors.
-  - *[light, dark]*
+- Palettes: There are 3 color palettes, where each palette is a combination of the 6 base colors that are of a single color type.
+  - light palette: *[light red, light yellow, light green, light cyan, light blue, light magenta]*  
+  - normal palette: *[normal red, normal yellow, normal green, normal cyan, normal blue, normal magenta]* 
+  - dark palette: *[dark red, dark yellow, dark green, dark cyan, dark blue, dark magenta]* 
+- Color Schemes: There are 2 color schemes that are organized using the 3 color palettes.
+  - light color scheme: *[normal palette, dark palette]*
+  - dark color scheme: *[normal palette, light palette]*
 
 ### Process of Extraction
 1. First, all the base colors are extracted from the image and placed into a dictionary:
