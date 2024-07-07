@@ -116,4 +116,5 @@ Each of these templates have a name that will be used to name the exported file 
 - magenta, &nbsp; light magenta, &nbsp; dark magenta
 
 ### NOTE ABOUT COLORS :
- - Color Codes `color0`, `color7`, `color8` and `color15`, as well as the `background` and `foreground`, have been excluded as they are hard-coded and dependent on the dominant color in the image.
+- Color Codes `color0`, `color7`, `color8` and `color15`, as well as the `background` and `foreground`, have been excluded as they are hard-coded and dependent on the dominant color in the image.
+- If you mistype one of the color names or Color Codes PyPalEx will automatically default to using black for that Color Code to avoid running into errors.
