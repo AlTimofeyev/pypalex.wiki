@@ -6,6 +6,7 @@ The purpose of PyPalEx is to be a bare-bones tool with the sole task of <b>ONLY<
 <h2 align=center>TABLE OF CONTENTS</h2>
 
 - [**Archive of Palette Examples**](https://github.com/AlTimofeyev/pypalex/wiki/Archive-of-Palette-Examples)
+- [**Configuration File**](https://github.com/AlTimofeyev/pypalex/wiki/Configuration-File)
 - [**Under The Hood**](#under-the-hood)
   - [**Definitions**](#definitions)
   - [**Process of Extraction**](#process-of-extraction)
