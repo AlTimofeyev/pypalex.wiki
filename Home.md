@@ -1,6 +1,6 @@
 <h2 align=center>PURPOSE</h2>
 <p align="justify">
-The purpose of PyPalEx is to be a bare-bones tool with the sole task of <b>ONLY</b> extracting colors from images. Nothing more. Nothing less. The extracted color palettes are organized in a way that resembles a color-scheme in the json file, but this organization of extracted colors is only meant for the ease of use by artists and those in the tech community that decide to use this tool to make their own theme managers. It's up to the people that use this tool to decide how they want to use the data in the json file(s). PyPalEx is currently a Command Line tool but should also be importable into Python projects via the <code>import</code> keyword.
+The purpose of PyPalEx is to be a bare-bones tool with the sole task of <b>ONLY</b> extracting colors from images. Nothing more. Nothing less. The extracted colors are organized into color palettes / color schemes / color themes and saved to JSON / YAML files, but this organization of extracted colors is only meant for the ease of use by artists and those in the tech community that decide to use this tool to make their own theme managers. It's up to the people that use this tool to decide how they want to use the data in the extracted file(s). PyPalEx is currently a Command Line tool but should also be importable into Python projects via the <code>import</code> keyword.
 </p>
 
 <br>
@@ -28,7 +28,7 @@ The purpose of PyPalEx is to be a bare-bones tool with the sole task of <b>ONLY<
 - [**Under The Hood**](#under-the-hood)
   - [Definitions](#definitions)
   - [Process of Extraction](#process-of-extraction)
-  - [Organization of Color Palettes into Color-Scheme Resemblance](#organization-of-color-palettes-into-color-scheme-resemblance)
+  - [Organization of Default Color Palettes](#organization-of-default-color-palettes)
 - [**Using Pastel Options**](#using-pastel-options)
   - [`--pastel` Option](#--pastel-option)
   - [`--pastel-light` Option](#--pastel-light-option)
@@ -129,7 +129,7 @@ Shows a preview of, and asks if the user wants to save, the extracted color pale
 ```sh
 palex --pastel -f path/to/image/dir/image.jpeg -o path/to/output/dir/
 ```
-Converts all the extracted color palettes into pastel.
+Converts all the extracted color types into pastel.
 
 <br>
 
@@ -137,7 +137,7 @@ Converts all the extracted color palettes into pastel.
 ```sh
 palex --pastel-light -f path/to/image/dir/image.jpeg -o path/to/output/dir/
 ```
-Converts light color palette into pastel.
+Converts light color types into pastel.
 
 <br>
 
@@ -145,7 +145,7 @@ Converts light color palette into pastel.
 ```sh
 palex --pastel-normal -f path/to/image/dir/image.jpeg -o path/to/output/dir/
 ```
-Converts normal color palette into pastel.
+Converts normal color types into pastel.
 
 <br>
 
@@ -153,7 +153,7 @@ Converts normal color palette into pastel.
 ```sh
 palex --pastel-dark -f path/to/image/dir/image.jpeg -o path/to/output/dir/
 ```
-Converts dark color palette into pastel.
+Converts dark color types into pastel.
 
 <br>
 
@@ -211,13 +211,13 @@ This section is just going to explain how the palette extractor works.
   - *[red, yellow, green, cyan, blue, magenta]*  
 - Color Types: Each base color has 3 color types.
   - *[light, normal, dark]*
-- Palettes: There are 3 color palettes, where each palette is a combination of the 6 base colors that are of a single color type.
-  - light palette: *[light red, light yellow, light green, light cyan, light blue, light magenta]*  
-  - normal palette: *[normal red, normal yellow, normal green, normal cyan, normal blue, normal magenta]* 
-  - dark palette: *[dark red, dark yellow, dark green, dark cyan, dark blue, dark magenta]* 
-- Color Schemes: There are 2 color schemes that are organized using the 3 color palettes.
-  - light color scheme: *[normal palette, dark palette]*
-  - dark color scheme: *[normal palette, light palette]*
+  - Each color type is a combination of the 6 base colors that are of a single color type.
+    - light type: *[light red, light yellow, light green, light cyan, light blue, light magenta]*  
+    - normal type: *[normal red, normal yellow, normal green, normal cyan, normal blue, normal magenta]* 
+    - dark type: *[dark red, dark yellow, dark green, dark cyan, dark blue, dark magenta]* 
+- Palette Types: There are 2 palette types that are available.
+  - A light palette type: contains a light background and dark foreground.
+  - A dark palette type: contains a dark background and light foreground.
 
 ### Process of Extraction
 1. First, all the base colors are extracted from the image and placed into a dictionary:
@@ -244,70 +244,70 @@ This section is just going to explain how the palette extractor works.
    - The foreground is always a shade of the complementary color.
 7. The background and foreground saturation and lightness values are hardcoded, to avoid clashing colors and for better contrast.
 
-### Organization of Color Palettes into Color-Scheme Resemblance
-1. **The Light color scheme:**
+### Organization of Default Color Palettes
+1. **The Light color palette:**
    - background: "light background" (hardcoded to be light)
    - foreground: "dark foreground" (hardcoded to be dark)
-   - normal colors: "normal palette"
-   - bright colors: "dark palette"
-2. **The Dark color scheme:**
+   - standard colors: "normal color type"
+   - high-intensity colors: "dark color type"
+2. **The Dark color palette:**
    - background: "dark background" (hardcoded to be dark)
    - foreground: "light foreground" (hardcoded to be light)
-   - normal colors: "normal palette"
-   - bright colors: "light palette"
+   - standard colors: "normal color type"
+   - high-intensity colors: "light color type"
 
 <br>
 <br>
 
 <h2 align=center id="using-pastel-options">USING PASTEL OPTIONS</h2>
 <p align="justify">
-As mentioned in the README description, PyPalEx also has pastel options for the user to use that affect the color palettes. To avoid misunderstandings, color palette in this case will only refer to the 6 base colors and not the black, white, background or foreground colors. Below you will find some examples of how the pastel options affect the color palettes in the organized color-schemes.
+As mentioned in the README description, PyPalEx also has pastel options for the user to use that affect the color types. To avoid misunderstandings, color types in this case will only refer to the 6 base colors and not the black, white, background or foreground colors. Below you will find some examples of how the pastel options affect the default color palettes.
 </p>
 
 ### `--pastel` Option
-1. **The Light color scheme:**
+1. **The Light color palettes:**
    - background: "light background" (hardcoded to be light)
    - foreground: "dark foreground" (hardcoded to be dark)
-   - normal colors: "normal **_pastel_** palette"
-   - bright colors: "dark **_pastel_** palette"
+   - standard colors: "normal **_pastel_** color type"
+   - high-intensity colors: "dark **_pastel_** color type"
 2. **The Dark color scheme:**
    - background: "dark background" (hardcoded to be dark)
    - foreground: "light foreground" (hardcoded to be light)
-   - normal colors: "normal **_pastel_** palette"
-   - bright colors: "light **_pastel_** palette"
+   - standard colors: "normal **_pastel_** color type"
+   - high-intensity colors: "light **_pastel_** color type"
 
 ### `--pastel-light` Option
-1. **The Light color scheme:**
+1. **The Light color palettes:**
    - background: "light background" (hardcoded to be light)
    - foreground: "dark foreground" (hardcoded to be dark)
-   - normal colors: "normal palette"
-   - bright colors: "dark palette"
+   - standard colors: "normal color type"
+   - high-intensity colors: "dark color type"
 2. **The Dark color scheme:**
    - background: "dark background" (hardcoded to be dark)
    - foreground: "light foreground" (hardcoded to be light)
-   - normal colors: "normal palette"
-   - bright colors: "light **_pastel_** palette"
+   - standard colors: "normal color type"
+   - high-intensity colors: "light **_pastel_** color type"
 
 ### `--pastel-normal` Option
 1. **The Light color scheme:**
    - background: "light background" (hardcoded to be light)
    - foreground: "dark foreground" (hardcoded to be dark)
-   - normal colors: "normal **_pastel_** palette"
-   - bright colors: "dark palette"
+   - standard colors: "normal **_pastel_** color type"
+   - high-intensity colors: "dark color type"
 2. **The Dark color scheme:**
    - background: "dark background" (hardcoded to be dark)
    - foreground: "light foreground" (hardcoded to be light)
-   - normal colors: "normal **_pastel_** palette"
-   - bright colors: "light palette"
+   - standard colors: "normal **_pastel_** color type"
+   - high-intensity colors: "light color type"
 
 ### `--pastel-dark` Option
 1. **The Light color scheme:**
    - background: "light background" (hardcoded to be light)
    - foreground: "dark foreground" (hardcoded to be dark)
-   - normal colors: "normal palette"
-   - bright colors: "dark **_pastel_** palette"
+   - standard colors: "normal color type"
+   - high-intensity colors: "dark **_pastel_** color type"
 2. **The Dark color scheme:**
    - background: "dark background" (hardcoded to be dark)
    - foreground: "light foreground" (hardcoded to be light)
-   - normal colors: "normal palette"
-   - bright colors: "light palette"
+   - standard colors: "normal color type"
+   - high-intensity colors: "light color type"
