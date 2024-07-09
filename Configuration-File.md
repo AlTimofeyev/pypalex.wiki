@@ -69,7 +69,7 @@ exported-palettes:
 save-check &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;: Ask the user if they want to save the extracted palette - [True / False]  
 show-preview &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;: Show preview of extracted palette(s) before saving - [True / False]  
 export-file-format &nbsp;&nbsp;&nbsp;: Export file format options - ['json', 'yaml']  
-export-color-format : Export color format options - ['hex', 'rgb', 'hsv']  
+export-color-format : Export color format options - ['hex', 'rgb', 'hsv', 'ansi']  
 exported-palettes &nbsp;&nbsp;&nbsp;: Dictionary of palette templates to organize after extraction.  
 
 - Each palette MUST have a name (e.g. 'light-theme', 'dark-theme', 'mixed-light-theme', etc.).
