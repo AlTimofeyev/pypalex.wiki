@@ -97,7 +97,7 @@ palex -p path/to/image/dir/ -f image.png -o path/to/output/dir/
 ```sh
 palex -f image1.png image2.jpg image3.jpeg -o path/to/output/dir/ -p path/to/image/dir/
 ```
-The `-o --output` option can be used with both the `-f --files` and `-p --path` options. The sole purpose of the `-o --output` option is to let the user override the default output directory. Please refer to [Environment Variables](#environment-variables) for details about the default output directory.
+The `-o --output` option can be used with both the `-f --files` and `-p --path` options. The sole purpose of the `-o --output` option is to let the user override the default output directory. Please refer to [Environment Variables](https://github.com/AlTimofeyev/pypalex?tab=readme-ov-file#environment-variables) for details about the default output directory.
 
 <br>
 
@@ -231,9 +231,9 @@ This section is just going to explain how the palette extractor works.
        'Blue': ([2D list of light blue colors], [2D list of normal blue colors], [2D list of dark blue colors]),  
        'Magenta': ([2D list of light magenta colors], [2D list of normal magenta colors], [2D list of dark magenta colors]) }
 3. Only **ONE** color from each of the light/normal/dark color types is selected for each of the 6 base colors.
-   - { 'Red': [light red, normal red, dark red], 'Yellow': [light yellow, normal yellow, dark yellow],  
-       'Green': [light green, normal green, dark green], 'Cyan': [light cyan, normal cyan, dark cyan],  
-       'Blue': [light blue, normal blue, dark blue], 'Magenta': [light magenta, normal magenta, dark magenta] }
+   - { 'Red': [light red, red, dark red], 'Yellow': [light yellow, yellow, dark yellow],  
+       'Green': [light green, green, dark green], 'Cyan': [light cyan, cyan, dark cyan],  
+       'Blue': [light blue, blue, dark blue], 'Magenta': [light magenta, magenta, dark magenta] }
    - A variation of Euclidean Distance is used to select each of these colors.
    - There is a tiny bit of variation that was purposefully left in during this selection process, but the variation is so minor that it is barely noticeable and can be removed in the future if requested by the users.
 4. PyPalEx then checks for any missing colors and borrows them from one of the already-extracted colors.
